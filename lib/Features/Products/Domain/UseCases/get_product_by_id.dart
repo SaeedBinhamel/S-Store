@@ -1,5 +1,4 @@
 import 'package:electronic_ptoject/Features/Products/Domain/Repositories/product_repository.dart';
-
 import '../Entities/product.dart';
 
 class GetProductById {
