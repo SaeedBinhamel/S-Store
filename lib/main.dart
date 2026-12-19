@@ -4,7 +4,6 @@ import 'package:electronic_ptoject/Core/Theme/Cubit/them_Cubit.dart';
 import 'package:electronic_ptoject/Core/Theme/app_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-
 import 'Features/Cart/Presentation/Cubit/cart_cubit.dart';
 import 'Features/Products/Presentation/Bloc/product_bloc/product_bloc.dart';
 import 'Features/Products/Presentation/Bloc/product_bloc/product_event.dart';

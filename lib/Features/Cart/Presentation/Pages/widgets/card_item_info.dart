@@ -1,7 +1,4 @@
-import 'package:electronic_ptoject/Features/Cart/Presentation/Cubit/cart_cubit.dart';
-import 'package:electronic_ptoject/Features/Cart/Presentation/Cubit/cart_state.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 
 class CardItemInfo extends StatelessWidget {
   const CardItemInfo({
